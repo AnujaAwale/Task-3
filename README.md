@@ -28,3 +28,4 @@ This project predicts the selling price of used cars using Machine Learning algo
 
 ### Developed By
 Anuja Awale
+Last updated
