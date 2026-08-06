@@ -30,3 +30,5 @@ This project predicts the selling price of used cars using Machine Learning algo
 Anuja Awale
 
 Last updated
+streamlit url 
+https://task3car.streamlit.app/
